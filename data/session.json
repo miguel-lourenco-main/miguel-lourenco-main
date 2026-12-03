@@ -1,7 +1,49 @@
 {
- "generated": "2026-12-01T19:25:55+00:00",
+ "generated": "2026-12-03T00:35:04+00:00",
  "repos": 12,
  "commits": [
+  {
+   "repo": "sonora",
+   "iso": "2026-12-02T15:33:56Z",
+   "hash": "7d2897f3",
+   "subject": "chore(ci): pin infra include ref to consumer/sonora@1f20e864da6d"
+  },
+  {
+   "repo": "my-cv",
+   "iso": "2026-12-02T15:32:33Z",
+   "hash": "7ac22e6",
+   "subject": "chore(ci): pin infra include ref to consumer/my-cv@506aa50360ef"
+  },
+  {
+   "repo": "edgentranslate",
+   "iso": "2026-12-02T15:31:31Z",
+   "hash": "57a3375",
+   "subject": "chore(ci): pin infra include ref to consumer/edgentranslate@1ac2f2a7bc3c"
+  },
+  {
+   "repo": "edgenchat",
+   "iso": "2026-12-02T15:31:05Z",
+   "hash": "fe344f4",
+   "subject": "chore(ci): pin infra include ref to consumer/edgenchat@b89bf3b9831e"
+  },
+  {
+   "repo": "cash-register",
+   "iso": "2026-12-02T15:30:31Z",
+   "hash": "e70ee9d",
+   "subject": "chore(ci): pin infra include ref to consumer/cash_register@973d86778397"
+  },
+  {
+   "repo": "agentic-hub",
+   "iso": "2026-12-02T15:29:59Z",
+   "hash": "151c7ee",
+   "subject": "chore(ci): pin infra include ref to consumer/agentichub@e6113c8be563"
+  },
+  {
+   "repo": "ui-components",
+   "iso": "2026-12-02T15:29:39Z",
+   "hash": "f7f7099",
+   "subject": "chore(ci): pin infra include ref to consumer/ui-components@a5dfc4f73a54"
+  },
   {
    "repo": "claude-skills",
    "iso": "2026-11-22T14:17:19Z",
@@ -439,53 +481,11 @@
    "iso": "2026-10-16T12:58:30+01:00",
    "hash": "4b8ec48",
    "subject": "feat(intro): carry the warp from the name into the screens"
-  },
-  {
-   "repo": "my-cv",
-   "iso": "2026-10-16T12:52:47+01:00",
-   "hash": "e8a7aad",
-   "subject": "feat(projects): \"Featured\" showcase section ahead of the project track"
-  },
-  {
-   "repo": "claude-arcade",
-   "iso": "2026-10-16T12:51:11+01:00",
-   "hash": "7b38843",
-   "subject": "feat(voxelcraft): the ingredient-filter cookbook — work backwards from the satchel"
-  },
-  {
-   "repo": "my-cv",
-   "iso": "2026-10-16T12:48:36+01:00",
-   "hash": "4b1fbbb",
-   "subject": "feat(projects): \"Featured\" filter, selected by default"
-  },
-  {
-   "repo": "my-cv",
-   "iso": "2026-10-16T12:47:05+01:00",
-   "hash": "dd54084",
-   "subject": "feat(projects): add a featured-projects list"
-  },
-  {
-   "repo": "claude-arcade",
-   "iso": "2026-10-16T12:46:46+01:00",
-   "hash": "4043709",
-   "subject": "feat(voxelcraft): save files — carry a world to any browser"
-  },
-  {
-   "repo": "my-cv",
-   "iso": "2026-10-16T12:44:44+01:00",
-   "hash": "d1d2c95",
-   "subject": "fix(3d): drop the duplicate \"Tech Stack\" title on the tech window"
-  },
-  {
-   "repo": "my-cv",
-   "iso": "2026-10-16T12:44:44+01:00",
-   "hash": "396d9b1",
-   "subject": "feat(3d): guide arrows between windows in full-screen mode"
   }
  ],
  "loc": {
-  "TypeScript": 107373,
-  "JavaScript": 81161,
+  "TypeScript": 107428,
+  "JavaScript": 89943,
   "OCaml": 18055,
   "CSS": 9398,
   "Python": 5132,
