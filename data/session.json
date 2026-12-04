@@ -1,7 +1,37 @@
 {
- "generated": "2026-12-03T00:35:04+00:00",
+ "generated": "2026-12-04T03:16:18+00:00",
  "repos": 12,
  "commits": [
+  {
+   "repo": "my-cv",
+   "iso": "2026-12-03T22:36:47Z",
+   "hash": "3c4e132",
+   "subject": "chore(ci): pin infra include ref to consumer/my-cv@270a26504a5f"
+  },
+  {
+   "repo": "edgentranslate",
+   "iso": "2026-12-03T22:36:07Z",
+   "hash": "83f9bfe",
+   "subject": "chore(ci): pin infra include ref to consumer/edgentranslate@8b891307d662"
+  },
+  {
+   "repo": "edgenchat",
+   "iso": "2026-12-03T22:35:38Z",
+   "hash": "e1e63c5",
+   "subject": "chore(ci): pin infra include ref to consumer/edgenchat@c57b2dc94d79"
+  },
+  {
+   "repo": "cash-register",
+   "iso": "2026-12-03T22:35:09Z",
+   "hash": "84440fc",
+   "subject": "chore(ci): pin infra include ref to consumer/cash_register@9b1579d51fbd"
+  },
+  {
+   "repo": "agentic-hub",
+   "iso": "2026-12-03T22:34:51Z",
+   "hash": "672e023",
+   "subject": "chore(ci): pin infra include ref to consumer/agentichub@7fab4b38b1e6"
+  },
   {
    "repo": "sonora",
    "iso": "2026-12-02T15:33:56Z",
@@ -451,36 +481,6 @@
    "iso": "2026-10-16T13:09:24+01:00",
    "hash": "86de413",
    "subject": "docs(voxelcraft): the Upturn arc — a DRAFT proposal for the writing gate"
-  },
-  {
-   "repo": "claude-arcade",
-   "iso": "2026-10-16T13:08:29+01:00",
-   "hash": "cc0ed90",
-   "subject": "feat(voxelcraft): errands — the quest engine, phase 1"
-  },
-  {
-   "repo": "my-cv",
-   "iso": "2026-10-16T13:07:26+01:00",
-   "hash": "25023c9",
-   "subject": "feat(3d): prototype holographic windows projected from the hand"
-  },
-  {
-   "repo": "claude-arcade",
-   "iso": "2026-10-16T13:01:50+01:00",
-   "hash": "414b8aa",
-   "subject": "feat(voxelcraft): settlement tiers + spacing — hamlets, villages, dense villages"
-  },
-  {
-   "repo": "my-cv",
-   "iso": "2026-10-16T13:01:49+01:00",
-   "hash": "1ba5c69",
-   "subject": "feat(projects): optional walkthrough video as the first media slide"
-  },
-  {
-   "repo": "my-cv",
-   "iso": "2026-10-16T12:58:30+01:00",
-   "hash": "4b8ec48",
-   "subject": "feat(intro): carry the warp from the name into the screens"
   }
  ],
  "loc": {
