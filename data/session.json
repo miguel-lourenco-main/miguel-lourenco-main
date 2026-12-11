@@ -1,7 +1,19 @@
 {
- "generated": "2026-12-11T15:45:55+00:00",
+ "generated": "2026-12-11T18:17:15+00:00",
  "repos": 12,
  "commits": [
+  {
+   "repo": "ui-components",
+   "iso": "2026-12-11T17:15:36Z",
+   "hash": "db3b28a",
+   "subject": "chore(ci): pin infra include ref to consumer/ui-components@8b24c133c7c8"
+  },
+  {
+   "repo": "sonora",
+   "iso": "2026-12-11T17:15:30Z",
+   "hash": "9ebbd43b",
+   "subject": "chore(ci): pin infra include ref to consumer/sonora@78236d631ea5"
+  },
   {
    "repo": "claude-skills",
    "iso": "2026-12-11T12:21:21Z",
@@ -469,18 +481,6 @@
    "iso": "2026-10-16T19:55:19+01:00",
    "hash": "71f23e9",
    "subject": "chore(infra): pin to consumer/my-cv (c73997d5), which carries infra main"
-  },
-  {
-   "repo": "edgentranslate",
-   "iso": "2026-10-16T19:25:14+01:00",
-   "hash": "6dfc3ff",
-   "subject": "chore(infra): pin to the merged infra main (68644e0f)"
-  },
-  {
-   "repo": "edgentranslate",
-   "iso": "2026-10-16T19:14:37+01:00",
-   "hash": "7a6f0b8",
-   "subject": "chore(infra): bump to 6b0a7a37 — the subscription token is the only credential"
   }
  ],
  "loc": {
