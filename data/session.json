@@ -1,7 +1,13 @@
 {
- "generated": "2026-12-10T16:56:12+00:00",
+ "generated": "2026-12-11T15:45:55+00:00",
  "repos": 12,
  "commits": [
+  {
+   "repo": "claude-skills",
+   "iso": "2026-12-11T12:21:21Z",
+   "hash": "0ca159b",
+   "subject": "fix(model-router): 0.5.2 — the usage review reads the profile in CLAUDE_CONFIG_DIR, and only advised prompts count as advised"
+  },
   {
    "repo": "my-cv",
    "iso": "2026-12-03T22:36:47Z",
@@ -475,12 +481,6 @@
    "iso": "2026-10-16T19:14:37+01:00",
    "hash": "7a6f0b8",
    "subject": "chore(infra): bump to 6b0a7a37 — the subscription token is the only credential"
-  },
-  {
-   "repo": "claude-arcade",
-   "iso": "2026-10-16T13:09:24+01:00",
-   "hash": "86de413",
-   "subject": "docs(voxelcraft): the Upturn arc — a DRAFT proposal for the writing gate"
   }
  ],
  "loc": {
@@ -488,7 +488,7 @@
   "JavaScript": 89943,
   "OCaml": 18055,
   "CSS": 9398,
-  "Python": 5132,
+  "Python": 5177,
   "Shell": 4387,
   "HTML": 3809,
   "SQL": 664
