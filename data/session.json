@@ -1,7 +1,49 @@
 {
- "generated": "2026-12-19T07:58:48+00:00",
+ "generated": "2026-12-20T05:37:18+00:00",
  "repos": 12,
  "commits": [
+  {
+   "repo": "ui-components",
+   "iso": "2026-12-19T19:18:54Z",
+   "hash": "884109a",
+   "subject": "chore(ci): pin infra include ref to consumer/ui-components@38be06febf0b"
+  },
+  {
+   "repo": "sonora",
+   "iso": "2026-12-19T19:18:32Z",
+   "hash": "0da76f24",
+   "subject": "chore(ci): pin infra include ref to consumer/sonora@c0d59664ec9b"
+  },
+  {
+   "repo": "my-cv",
+   "iso": "2026-12-19T19:16:30Z",
+   "hash": "35edec5",
+   "subject": "chore(ci): pin infra include ref to consumer/my-cv@839bf3a83349"
+  },
+  {
+   "repo": "edgentranslate",
+   "iso": "2026-12-19T19:15:02Z",
+   "hash": "c984b76",
+   "subject": "chore(ci): pin infra include ref to consumer/edgentranslate@9e3ee038c1a6"
+  },
+  {
+   "repo": "edgenchat",
+   "iso": "2026-12-19T19:14:42Z",
+   "hash": "ea247bc",
+   "subject": "chore(ci): pin infra include ref to consumer/edgenchat@aceea2e5b0fd"
+  },
+  {
+   "repo": "agentic-hub",
+   "iso": "2026-12-19T19:14:22Z",
+   "hash": "68a9e5b",
+   "subject": "chore(ci): pin infra include ref to consumer/agentichub@7d6bab9a3682"
+  },
+  {
+   "repo": "cash-register",
+   "iso": "2026-12-19T19:13:50Z",
+   "hash": "2ebde0b",
+   "subject": "chore(ci): pin infra include ref to consumer/cash_register@44c1d7c9c4e1"
+  },
   {
    "repo": "ui-components",
    "iso": "2026-12-11T17:15:36Z",
@@ -439,48 +481,6 @@
    "iso": "2026-10-16T22:43:47+01:00",
    "hash": "5a043ef",
    "subject": "ci: build the legacy branch under /legacy on GitLab Pages"
-  },
-  {
-   "repo": "edgentranslate",
-   "iso": "2026-10-16T22:42:38+01:00",
-   "hash": "b0322ae",
-   "subject": "fix(compare): keep the left edge of a wide DOCX page reachable"
-  },
-  {
-   "repo": "agentic-hub",
-   "iso": "2026-10-16T19:57:30+01:00",
-   "hash": "5c300ea",
-   "subject": "chore(infra): bump to consumer/agentichub 31a7e961 — Claude Code on the subscription replaces Cursor"
-  },
-  {
-   "repo": "edgentranslate",
-   "iso": "2026-10-16T19:55:38+01:00",
-   "hash": "51985b7",
-   "subject": "chore(infra): pin to consumer/edgentranslate (debd667e), which carries infra main"
-  },
-  {
-   "repo": "cash-register",
-   "iso": "2026-10-16T19:55:33+01:00",
-   "hash": "4c95d2f",
-   "subject": "chore(infra): pin to consumer/cash_register (10c93cf6), which carries infra main"
-  },
-  {
-   "repo": "edgenchat",
-   "iso": "2026-10-16T19:55:29+01:00",
-   "hash": "18b32b8",
-   "subject": "chore(infra): pin to consumer/edgenchat (957b430c), which carries infra main"
-  },
-  {
-   "repo": "ui-components",
-   "iso": "2026-10-16T19:55:24+01:00",
-   "hash": "4408b76",
-   "subject": "chore(infra): pin to consumer/ui-components (0970bc3e), which carries infra main"
-  },
-  {
-   "repo": "my-cv",
-   "iso": "2026-10-16T19:55:19+01:00",
-   "hash": "71f23e9",
-   "subject": "chore(infra): pin to consumer/my-cv (c73997d5), which carries infra main"
   }
  ],
  "loc": {
