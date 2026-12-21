@@ -1,7 +1,49 @@
 {
- "generated": "2026-12-20T08:16:17+00:00",
+ "generated": "2026-12-21T06:16:02+00:00",
  "repos": 12,
  "commits": [
+  {
+   "repo": "agentic-hub",
+   "iso": "2026-12-20T23:47:13Z",
+   "hash": "5d0061f",
+   "subject": "chore(ci): pin infra include ref to consumer/agentichub@811826152d19"
+  },
+  {
+   "repo": "cash-register",
+   "iso": "2026-12-20T23:45:29Z",
+   "hash": "9b9dfc8",
+   "subject": "chore(ci): pin infra include ref to consumer/cash_register@8da9d1492bc5"
+  },
+  {
+   "repo": "edgenchat",
+   "iso": "2026-12-20T23:44:22Z",
+   "hash": "2dcaccc",
+   "subject": "chore(ci): pin infra include ref to consumer/edgenchat@e0f97da31f07"
+  },
+  {
+   "repo": "edgentranslate",
+   "iso": "2026-12-20T23:43:07Z",
+   "hash": "89ddd2e",
+   "subject": "chore(ci): pin infra include ref to consumer/edgentranslate@e638d3f160de"
+  },
+  {
+   "repo": "my-cv",
+   "iso": "2026-12-20T23:39:36Z",
+   "hash": "c04da6c",
+   "subject": "chore(ci): pin infra include ref to consumer/my-cv@e5743b83ce58"
+  },
+  {
+   "repo": "sonora",
+   "iso": "2026-12-20T23:34:12Z",
+   "hash": "1f9bd4b6",
+   "subject": "chore(ci): pin infra include ref to consumer/sonora@c40c25e11432"
+  },
+  {
+   "repo": "ui-components",
+   "iso": "2026-12-20T23:32:42Z",
+   "hash": "c4688c4",
+   "subject": "chore(ci): pin infra include ref to consumer/ui-components@f5405bda21b9"
+  },
   {
    "repo": "ui-components",
    "iso": "2026-12-19T19:18:54Z",
@@ -439,48 +481,6 @@
    "iso": "2026-10-18T23:54:00+01:00",
    "hash": "60a6cfd",
    "subject": "perf(library): lazy-load per-entry data on the detail view"
-  },
-  {
-   "repo": "ui-components",
-   "iso": "2026-10-18T23:52:31+01:00",
-   "hash": "8f288a5",
-   "subject": "feat(library): keep Obsidian vault data in a local-only overlay"
-  },
-  {
-   "repo": "ui-components",
-   "iso": "2026-10-18T23:47:59+01:00",
-   "hash": "0c55661",
-   "subject": "fix(requests): keep nested cn() calls valid in proposal previews"
-  },
-  {
-   "repo": "edgentranslate",
-   "iso": "2026-10-16T22:51:08+01:00",
-   "hash": "394a2e6",
-   "subject": "fix(engine): never end a chunk on a Markdown heading"
-  },
-  {
-   "repo": "edgentranslate",
-   "iso": "2026-10-16T22:45:14+01:00",
-   "hash": "2cd0551",
-   "subject": "ci-test: build ci-test/legacy-source as the legacy branch (do not merge)"
-  },
-  {
-   "repo": "edgentranslate",
-   "iso": "2026-10-16T22:44:09+01:00",
-   "hash": "1af9786",
-   "subject": "ci-test: run the legacy build and pages assembly on ci-test/* (do not merge)"
-  },
-  {
-   "repo": "edgentranslate",
-   "iso": "2026-10-16T22:43:47+01:00",
-   "hash": "9769738",
-   "subject": "feat(header): add a link between the current and legacy UI"
-  },
-  {
-   "repo": "edgentranslate",
-   "iso": "2026-10-16T22:43:47+01:00",
-   "hash": "5a043ef",
-   "subject": "ci: build the legacy branch under /legacy on GitLab Pages"
   }
  ],
  "loc": {
